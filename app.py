@@ -111,3 +111,8 @@ if st.button("Calculate BMI", use_container_width=True):
             "or pregnant individuals."
         )
 
+     
+   
+    
+
+       
